@@ -1,0 +1,23 @@
+{
+  "name": "ender/redis-client",
+  "description": "Optional Redis command adapter for Ender using ext-redis at runtime.",
+  "type": "library",
+  "license": "BSD-3-Clause",
+  "require": {
+    "php": "^8.4"
+  },
+  "suggest": {
+    "ext-redis": "Install to connect PhpRedisClient to a real Redis server."
+  },
+  "autoload": {
+    "psr-4": {
+      "GalacticShrine\\Ender\\Bridge\\RedisClient\\": ""
+    }
+  },
+  "authors": [
+    {
+      "name": "Damien James Ramon",
+      "email": "kizuna@galactic-shrine.com"
+    }
+  ]
+}
