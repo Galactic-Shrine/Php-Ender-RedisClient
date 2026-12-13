@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.redis.client_unavailable">Mae&#x27;r ffeil yn cael ei ddefnyddio ar gyfer data service.</text>
+  <text key="ender.redis.operation_failed">Mae&#x27;r ffatri ar gyfer y cwsmeriaid data yn cael eu ffatri.</text>
+</translations>

@@ -1,0 +1,2 @@
+ender.redis.client_unavailable: "Spojení s datovou službou není k dispozici."
+ender.redis.operation_failed: "Operace na datové službě selhala."

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.redis.client_unavailable">Data Service ನ್ನು ಸಂಪರ್ಕಿಸುವುದಿಲ್ಲ.</text>
+  <text key="ender.redis.operation_failed">Data Service ಗಳಲ್ಲಿ ಪ್ರಸ್ತುತ ಪ್ರಸ್ತುತ ಪ್ರಸ್ತುತ ಪ್ರಸ್ತುತ ಪ್ರಸ್ತುತ ಪ್ರಸ್ತುತ</text>
+</translations>

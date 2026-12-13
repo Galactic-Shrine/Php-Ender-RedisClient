@@ -1,0 +1,2 @@
+ender.redis.client_unavailable: "डेटा सेवाला कनेक्शन उपलब्ध नाही."
+ender.redis.operation_failed: "डेटा सर्विसच्या संचालनने विफल झाला."

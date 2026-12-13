@@ -1,0 +1,4 @@
+{
+  "ender.redis.client_unavailable": "Ny fifandraisana amin'ny data service dia tsy azo jerena.",
+  "ender.redis.operation_failed": "Ny asa ao amin'ny Data Service dia tsy nahazo fahadisoana."
+}

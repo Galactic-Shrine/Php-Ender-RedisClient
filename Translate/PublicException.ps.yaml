@@ -1,0 +1,2 @@
+ender.redis.client_unavailable: "د ډاټا د خدمت سره د اتصال نه ده."
+ender.redis.operation_failed: "د ډاټا د خدمتونو عملیات ناکام شوی."

@@ -1,0 +1,2 @@
+ender.redis.client_unavailable: "数据服务的连接不可用."
+ender.redis.operation_failed: "数据服务上的操作失败。"

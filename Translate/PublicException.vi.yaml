@@ -1,0 +1,2 @@
+ender.redis.client_unavailable: "Kết nối tới dịch vụ dữ liệu không sẵn sàng."
+ender.redis.operation_failed: "Hoạt động của dịch vụ dữ liệu thất bại."

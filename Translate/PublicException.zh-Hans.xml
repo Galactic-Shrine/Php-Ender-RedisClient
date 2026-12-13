@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.redis.client_unavailable">数据服务的连接不可用.</text>
+  <text key="ender.redis.operation_failed">数据服务上的操作失败。</text>
+</translations>

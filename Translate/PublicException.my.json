@@ -1,0 +1,4 @@
+{
+  "ender.redis.client_unavailable": "အဆိုပါ Data Service ကိုဆက်သွယ်မှုရရှိနိုင်မဟုတ်။",
+  "ender.redis.operation_failed": "အဆိုပါ Data Service အပေါ်အလုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်."
+}

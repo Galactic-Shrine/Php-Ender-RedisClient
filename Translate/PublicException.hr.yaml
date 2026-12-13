@@ -1,0 +1,2 @@
+ender.redis.client_unavailable: "Povezivanje s uslugom podataka nije dostupno."
+ender.redis.operation_failed: "Operacija na servisu podataka nije uspjela."

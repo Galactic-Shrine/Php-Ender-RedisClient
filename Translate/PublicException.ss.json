@@ -1,0 +1,4 @@
+{
+  "ender.redis.client_unavailable": "Ukubonisa yonke imiphumela.",
+  "ender.redis.operation_failed": "Ukubonisa yonke imiphumela nge-data service."
+}

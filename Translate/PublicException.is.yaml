@@ -1,0 +1,2 @@
+ender.redis.client_unavailable: "Samskipti við gögnþjónustu er ekki til staðar."
+ender.redis.operation_failed: "Verkefni á gögnþjónustu missti."

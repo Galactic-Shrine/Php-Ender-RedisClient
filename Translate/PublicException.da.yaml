@@ -1,0 +1,2 @@
+ender.redis.client_unavailable: "Forbindelsen til datatjenesten er ikke tilgængelig."
+ender.redis.operation_failed: "Operationen på datatjenesten mislykkedes."

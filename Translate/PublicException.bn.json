@@ -1,0 +1,4 @@
+{
+  "ender.redis.client_unavailable": "পরিসেবা উপলব্ধকারীর সাথে সংযোগ উপলব্ধ নয়।",
+  "ender.redis.operation_failed": "তথ্য উপলব্ধকারী দ্বারা এই কর্ম বিফল হয়েছে।"
+}

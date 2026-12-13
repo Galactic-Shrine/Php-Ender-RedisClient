@@ -1,0 +1,2 @@
+ender.redis.client_unavailable: "Lidhja me shërbimin e të dhënave nuk është në dispozicion."
+ender.redis.operation_failed: "Operacioni në shërbimin e të dhënave dështoi."

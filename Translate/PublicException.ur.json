@@ -1,0 +1,4 @@
+{
+  "ender.redis.client_unavailable": "اعداد و شمار کی خدمت سے تعلق رکھنے والا غیر معینہ ہے۔",
+  "ender.redis.operation_failed": "ڈاٹ کام پر عمل ناکام رہا۔"
+}

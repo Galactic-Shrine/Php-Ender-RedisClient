@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.redis.client_unavailable">Povezava s podatkovno storitvijo ni na voljo.</text>
+  <text key="ender.redis.operation_failed">Delovanje na podatkovni storitvi ni uspelo.</text>
+</translations>

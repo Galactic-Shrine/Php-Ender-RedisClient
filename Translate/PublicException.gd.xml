@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.redis.client_unavailable">Dùn Dè an Dùn Dè an Dùn Dè an Dùn Dè.</text>
+  <text key="ender.redis.operation_failed">Tha an Data Service a tha eacon.</text>
+</translations>

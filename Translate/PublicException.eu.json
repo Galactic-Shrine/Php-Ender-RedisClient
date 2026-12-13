@@ -1,0 +1,4 @@
+{
+  "ender.redis.client_unavailable": "Datu-zerbitzurako konexioa ez dago erabilgarri.",
+  "ender.redis.operation_failed": "Datu-zerbitzuko eragiketak huts egin du."
+}

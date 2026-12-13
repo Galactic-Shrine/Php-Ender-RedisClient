@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.redis.client_unavailable">La conneccion al servici de dades es pas disponible.</text>
+  <text key="ender.redis.operation_failed">L&#x27;operacion dins lo servici de dades s&#x27;es fracassat.</text>
+</translations>

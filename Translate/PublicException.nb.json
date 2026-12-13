@@ -1,0 +1,4 @@
+{
+  "ender.redis.client_unavailable": "Tilkoblingen til datatjenesten er utilgjengelig.",
+  "ender.redis.operation_failed": "Operasjonen på datatjenesten mislyktes."
+}

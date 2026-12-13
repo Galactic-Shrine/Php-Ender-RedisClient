@@ -1,0 +1,4 @@
+{
+  "ender.redis.client_unavailable": "無法接通相關資料服務。",
+  "ender.redis.operation_failed": "在數據服務上操作失敗了。"
+}

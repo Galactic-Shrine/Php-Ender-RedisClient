@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.redis.client_unavailable">பின் Personal Information,Contact Information னை நிரப்பவும் .</text>
+  <text key="ender.redis.operation_failed">மெனுவில் தோன்றும், Staff details ஐ Click செய்யவும்.</text>
+</translations>

@@ -1,0 +1,2 @@
+ender.redis.client_unavailable: "Sambungan ka layanan data teu tersedia."
+ender.redis.operation_failed: "Operasi dina layanan data gagal."

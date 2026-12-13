@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="pt-BR" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.redis.client_unavailable" xml:space="preserve"><source>The connection to the data service is unavailable.</source><target>A conexão com o serviço de dados não está disponível.</target></trans-unit>
+      <trans-unit id="ender.redis.operation_failed" xml:space="preserve"><source>The operation on the data service failed.</source><target>A operação no serviço de dados falhou.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

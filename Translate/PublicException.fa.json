@@ -1,0 +1,4 @@
+{
+  "ender.redis.client_unavailable": "ارتباط با سرویس داده ها در دسترس نیست.",
+  "ender.redis.operation_failed": "عملیات در سرویس داده ها شکست خورد."
+}

@@ -1,0 +1,2 @@
+ender.redis.client_unavailable: "Veri hizmeti ile bağlantı mevcut değildir."
+ender.redis.operation_failed: "Veri hizmeti üzerindeki operasyon başarısız oldu."

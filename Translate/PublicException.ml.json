@@ -1,0 +1,4 @@
+{
+  "ender.redis.client_unavailable": "ഡാറ്റ സേവനത്തിന്റെ ബന്ധം ലഭ്യമല്ല.",
+  "ender.redis.operation_failed": "ഡാറ്റ സേവനത്തിന്റെ പ്രവർത്തനം പരാജയപ്പെട്ടു."
+}

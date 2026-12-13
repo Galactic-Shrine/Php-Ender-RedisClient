@@ -1,0 +1,2 @@
+ender.redis.client_unavailable: "Az adatszolgáltatáshoz való csatlakozás nem elérhető."
+ender.redis.operation_failed: "Az adatszolgáltatásra vonatkozó művelet nem sikerült."

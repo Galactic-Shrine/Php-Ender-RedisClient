@@ -1,0 +1,2 @@
+ender.redis.client_unavailable: "Pieslēgums datu pakalpojumam nav pieejams."
+ender.redis.operation_failed: "Neizdevās veikt datu pakalpojuma darbību."

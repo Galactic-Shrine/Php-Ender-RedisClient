@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.redis.client_unavailable">اعداد و شمار جي خدمت کان اتصال نه آهي.</text>
+  <text key="ender.redis.operation_failed">اعداد و شمار جي خدمت ۾ عمل به ناکام ٿي.</text>
+</translations>

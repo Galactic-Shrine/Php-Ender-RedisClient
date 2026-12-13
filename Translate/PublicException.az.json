@@ -1,0 +1,4 @@
+{
+  "ender.redis.client_unavailable": "Data xidmətinin bağlantısı mövcuddur.",
+  "ender.redis.operation_failed": "Data xidmətinin təhlükəsizliyi."
+}

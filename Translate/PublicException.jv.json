@@ -1,0 +1,4 @@
+{
+  "ender.redis.client_unavailable": "Sambungan kanggo layanan data ora ora bisa.",
+  "ender.redis.operation_failed": "Operasi ing layanan data gagal."
+}

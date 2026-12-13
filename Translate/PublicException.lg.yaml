@@ -1,0 +1,2 @@
+ender.redis.client_unavailable: "Uluzi ya data service ayakabisa."
+ender.redis.operation_failed: "Operations on data service a na."

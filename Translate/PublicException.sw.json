@@ -1,0 +1,4 @@
+{
+  "ender.redis.client_unavailable": "Uunganisho wa huduma ya data hauwezi kupatikana.",
+  "ender.redis.operation_failed": "Shughuli za huduma ya data zimeshindwa."
+}

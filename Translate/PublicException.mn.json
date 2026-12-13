@@ -1,0 +1,4 @@
+{
+  "ender.redis.client_unavailable": "Дараа нь мэдээлэл үйлчилгээг холбогдсон байдаг.",
+  "ender.redis.operation_failed": "Дат үйлчилгээний үйл ажиллагаа үр дүнтэй байна."
+}

@@ -1,0 +1,2 @@
+ender.redis.client_unavailable: "הקשר לשירות הנתונים אינו זמין."
+ender.redis.operation_failed: "הפעולה על שירות הנתונים נכשלה."

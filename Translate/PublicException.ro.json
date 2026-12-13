@@ -1,0 +1,4 @@
+{
+  "ender.redis.client_unavailable": "Conexiunea la serviciul de date nu este disponibilă.",
+  "ender.redis.operation_failed": "Operaţiunea serviciului de date a eşuat."
+}

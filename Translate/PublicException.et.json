@@ -1,0 +1,4 @@
+{
+  "ender.redis.client_unavailable": "Ühendus andmesideteenusega ei ole kättesaadav.",
+  "ender.redis.operation_failed": "Operatsioon andmeteenuses nurjus."
+}

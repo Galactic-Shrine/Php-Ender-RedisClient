@@ -1,0 +1,2 @@
+ender.redis.client_unavailable: "Walang kaugnayan ang data service."
+ender.redis.operation_failed: "Nabigo ang operasyon sa data service."

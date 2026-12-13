@@ -1,0 +1,4 @@
+{
+  "ender.redis.client_unavailable": "Приклучокот на услугата за податоци не е достапен.",
+  "ender.redis.operation_failed": "Операцијата на службата за податоци не успеа."
+}

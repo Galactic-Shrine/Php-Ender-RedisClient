@@ -1,0 +1,4 @@
+{
+  "ender.redis.client_unavailable": "I-connection to the data service is unaccessible.",
+  "ender.redis.operation_failed": "Ukusebenza kwe-Data Service ku-Data Service ku-Data Service ku-Data Service ku-Data Service."
+}

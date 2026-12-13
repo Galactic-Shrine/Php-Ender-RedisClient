@@ -1,0 +1,2 @@
+ender.redis.client_unavailable: "Η σύνδεση με την υπηρεσία δεδομένων δεν είναι διαθέσιμη."
+ender.redis.operation_failed: "Η λειτουργία στην υπηρεσία δεδομένων απέτυχε."

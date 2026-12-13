@@ -1,0 +1,2 @@
+ender.redis.client_unavailable: "Níl an nasc leis an tseirbhís sonraí ar fáil."
+ender.redis.operation_failed: "Theip ar an oibríocht ar an tseirbhís sonraí."

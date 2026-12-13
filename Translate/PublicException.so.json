@@ -1,0 +1,4 @@
+{
+  "ender.redis.client_unavailable": "Haku soo xiriir ee Data Service waa in aad ku saabsan.",
+  "ender.redis.operation_failed": "Haku soo xiriir ee Data Service ayaa ka mid ah."
+}

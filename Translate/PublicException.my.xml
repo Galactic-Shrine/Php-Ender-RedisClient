@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.redis.client_unavailable">အဆိုပါ Data Service ကိုဆက်သွယ်မှုရရှိနိုင်မဟုတ်။</text>
+  <text key="ender.redis.operation_failed">အဆိုပါ Data Service အပေါ်အလုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်လုပ်.</text>
+</translations>

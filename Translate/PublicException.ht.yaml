@@ -1,0 +1,2 @@
+ender.redis.client_unavailable: "Koneksyon nan sèvis done yo pa disponib."
+ender.redis.operation_failed: "Operasyon an nan sèvis done a te fè fòm."

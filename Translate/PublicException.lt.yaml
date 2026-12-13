@@ -1,0 +1,2 @@
+ender.redis.client_unavailable: "Jungtis su duomenų perdavimo paslauga neprieinama."
+ender.redis.operation_failed: "@ info: whatsthis"

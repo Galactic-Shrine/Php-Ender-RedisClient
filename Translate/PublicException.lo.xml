@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.redis.client_unavailable">ການເຊື່ອມຕໍ່ກັບການບໍລິການຂໍ້ມູນແມ່ນບໍ່ຖືກຕ້ອງ.</text>
+  <text key="ender.redis.operation_failed">ການເຮັດວຽກກ່ຽວກັບການບໍລິການຂໍ້ມູນບໍ່ໄດ້ເຮັດວຽກ.</text>
+</translations>

@@ -1,0 +1,4 @@
+{
+  "ender.redis.client_unavailable": "දත්ත සේවා සමඟ සම්බන්ධතාව ලබා ගත නොහැකි වේ.",
+  "ender.redis.operation_failed": "දත්ත සේවය පිළිබඳ ක් රියාකාරීත්වය අසාර්ථක විය."
+}

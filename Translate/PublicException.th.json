@@ -1,0 +1,4 @@
+{
+  "ender.redis.client_unavailable": "ไม่สามารถเชื่อมต่อไปยังบริการข้อมูลได้",
+  "ender.redis.operation_failed": "ปฏิบัติการบนบริการข้อมูลล้มเหลว"
+}

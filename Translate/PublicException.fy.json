@@ -1,0 +1,4 @@
+{
+  "ender.redis.client_unavailable": "De oanbinding oan de gegevensdienst is noch oanbod.",
+  "ender.redis.operation_failed": "De operaasje op it data-dienst fûn fûn."
+}

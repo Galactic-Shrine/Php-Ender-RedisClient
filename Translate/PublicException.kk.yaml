@@ -1,0 +1,2 @@
+ender.redis.client_unavailable: "Қаланың ең айқын көркемдік теңіздің өңдеуге қолдан тұрады."
+ender.redis.operation_failed: "Ауыздан дағдарысдан дағдарысдан тұрады."

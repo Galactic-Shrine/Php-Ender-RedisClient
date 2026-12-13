@@ -1,0 +1,2 @@
+ender.redis.client_unavailable: "ការចូលទៅក្នុងសេវាកម្មទិន្នន័យមិនអាចរកបាន។"
+ender.redis.operation_failed: "ការធ្វើដំណើរការលើសេវាកម្មទិន្នន័យបានមិនធ្វើដំណើរការ។"

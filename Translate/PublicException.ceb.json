@@ -1,0 +1,4 @@
+{
+  "ender.redis.client_unavailable": "Ang koneksiyon sa data service mao ang wala.",
+  "ender.redis.operation_failed": "Ang operasyon sa Data Service nagpadala."
+}

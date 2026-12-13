@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.redis.client_unavailable">Приклучокот на услугата за податоци не е достапен.</text>
+  <text key="ender.redis.operation_failed">Операцијата на службата за податоци не успеа.</text>
+</translations>

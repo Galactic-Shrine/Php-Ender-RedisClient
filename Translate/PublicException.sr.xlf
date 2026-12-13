@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="sr" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.redis.operation_failed" xml:space="preserve"><source>The operation on the data service failed.</source><target>Операција на сервису података није успела.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

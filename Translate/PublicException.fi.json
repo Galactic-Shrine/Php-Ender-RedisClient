@@ -1,0 +1,4 @@
+{
+  "ender.redis.client_unavailable": "Yhteys tietopalveluun ei ole käytettävissä.",
+  "ender.redis.operation_failed": "Tietopalvelun toiminta epäonnistui."
+}

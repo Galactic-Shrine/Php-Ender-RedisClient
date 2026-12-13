@@ -1,0 +1,4 @@
+{
+  "ender.redis.client_unavailable": "Mae'r ffeil yn cael ei ddefnyddio ar gyfer data service.",
+  "ender.redis.operation_failed": "Mae'r ffatri ar gyfer y cwsmeriaid data yn cael eu ffatri."
+}

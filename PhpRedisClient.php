@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace GalacticShrine\Ender\Bridge\RedisClient;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use RuntimeException;
 use Throwable;
 
@@ -13,7 +14,14 @@ final readonly class PhpRedisClient implements RedisClientInterface
     public function __construct(private object $Connection)
     {
         if (!class_exists('Redis') || !$Connection instanceof \Redis) {
-            throw new RuntimeException('ext-redis is required for PhpRedisClient.');
+            $Exception = new RuntimeException('ext-redis is required for PhpRedisClient.');
+            if (class_exists(ExceptionMessages::class)) {
+                ExceptionMessages::Attach(
+                    $Exception,
+                    'ender.redis.client_unavailable',
+                );
+            }
+            throw $Exception;
         }
     }
 
@@ -24,11 +32,25 @@ final readonly class PhpRedisClient implements RedisClientInterface
             $Result = $this->Connection->rawCommand($Name, ...$Arguments);
             $Error = $this->Connection->getLastError();
             if (is_string($Error) && $Error !== '') {
-                throw new RuntimeException('Redis ' . $Name . ': ' . $Error);
+                $Exception = new RuntimeException('Redis ' . $Name . ': ' . $Error);
+                if (class_exists(ExceptionMessages::class)) {
+                    ExceptionMessages::Attach(
+                        $Exception,
+                        'ender.redis.operation_failed',
+                    );
+                }
+                throw $Exception;
             }
             return $Result;
         } catch (Throwable $Error) {
-            throw new RuntimeException('Redis command ' . $Name . ' failed: ' . $Error->getMessage(), 0, $Error);
+            $Exception = new RuntimeException('Redis command ' . $Name . ' failed: ' . $Error->getMessage(), 0, $Error);
+            if (class_exists(ExceptionMessages::class)) {
+                ExceptionMessages::Attach(
+                    $Exception,
+                    'ender.redis.operation_failed',
+                );
+            }
+            throw $Exception;
         }
     }
 }

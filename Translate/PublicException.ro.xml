@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.redis.client_unavailable">Conexiunea la serviciul de date nu este disponibilă.</text>
+  <text key="ender.redis.operation_failed">Operaţiunea serviciului de date a eşuat.</text>
+</translations>

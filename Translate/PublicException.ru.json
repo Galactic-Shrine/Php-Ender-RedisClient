@@ -1,0 +1,4 @@
+{
+  "ender.redis.client_unavailable": "Подключение к службе данных недоступно.",
+  "ender.redis.operation_failed": "Операция на службе данных провалилась."
+}

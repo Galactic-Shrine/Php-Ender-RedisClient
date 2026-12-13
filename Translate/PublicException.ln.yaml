@@ -1,0 +1,2 @@
+ender.redis.client_unavailable: "Lelo ya data service ya makolinhot."
+ender.redis.operation_failed: "Operations na data service."

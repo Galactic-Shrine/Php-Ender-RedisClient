@@ -1,0 +1,2 @@
+ender.redis.client_unavailable: "La ligo al la datumservo estas neatingebla."
+ender.redis.operation_failed: "La operacio sur la datenservo malsukcesis."

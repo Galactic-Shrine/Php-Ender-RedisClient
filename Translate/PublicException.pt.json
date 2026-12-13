@@ -1,0 +1,4 @@
+{
+  "ender.redis.client_unavailable": "A conexão com o serviço de dados não está disponível.",
+  "ender.redis.operation_failed": "A operação no serviço de dados falhou."
+}

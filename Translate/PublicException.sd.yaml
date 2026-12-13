@@ -1,0 +1,2 @@
+ender.redis.client_unavailable: "اعداد و شمار جي خدمت کان اتصال نه آهي."
+ender.redis.operation_failed: "اعداد و شمار جي خدمت ۾ عمل به ناکام ٿي."

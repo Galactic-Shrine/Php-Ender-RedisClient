@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="uz" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.redis.client_unavailable" xml:space="preserve"><source>The connection to the data service is unavailable.</source><target>Datasizga internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet internet.</target></trans-unit>
+      <trans-unit id="ender.redis.operation_failed" xml:space="preserve"><source>The operation on the data service failed.</source><target>Datatari bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan bilan.</target></trans-unit>
+    </body>
+  </file>
+</xliff>
